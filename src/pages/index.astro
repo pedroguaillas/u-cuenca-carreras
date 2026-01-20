@@ -1,0 +1,63 @@
+---
+import Layout from '../layouts/Layout.astro';
+import CareerCard from '../components/CareerCard.astro';
+import carreras from '../data/carreras.json';
+
+const areas = [...new Set(carreras.map(c => c.area))];
+---
+
+<Layout title="Oferta Académica UCuenca 2025">
+  <main class="max-w-7xl mx-auto px-4 py-12">
+    <header class="text-center mb-12">
+      <h1 class="text-5xl font-extrabold text-blue-900">Oferta Académica 2025</h1>
+      <p class="text-xl text-gray-600 mt-4">Explora nuestras 56 carreras de tercer nivel [cite: 94]</p>
+    </header>
+
+    <section class="sticky top-4 z-50 bg-white/80 backdrop-blur-md p-6 rounded-2xl shadow-xl mb-12 border border-blue-100">
+      <div class="flex flex-col md:flex-row gap-4">
+        <input 
+          type="text" 
+          id="search" 
+          placeholder="¿Qué quieres estudiar? Ej: Medicina, Derecho..." 
+          class="flex-1 p-4 rounded-xl border-2 border-gray-200 focus:border-blue-500 outline-none transition-all"
+        />
+        <select id="filter" class="p-4 rounded-xl border-2 border-gray-200 bg-white outline-none">
+          <option value="all">Todas las Áreas</option>
+          {areas.map(area => <option value={area}>{area}</option>)}
+        </select>
+      </div>
+    </section>
+
+    <div id="grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {carreras.map(c => <CareerCard carrera={c} />)}
+    </div>
+  </main>
+</Layout>
+
+<script>
+  const searchInput = document.getElementById('search');
+  const filterSelect = document.getElementById('filter');
+  const cards = document.querySelectorAll('.career-card');
+
+  function filterContent() {
+    const searchTerm = searchInput.value.toLowerCase();
+    const filterValue = filterSelect.value;
+
+    cards.forEach(card => {
+      const name = card.getAttribute('data-name');
+      const category = card.getAttribute('data-category');
+      
+      const matchesSearch = name.includes(searchTerm);
+      const matchesFilter = filterValue === 'all' || category === filterValue;
+
+      if (matchesSearch && matchesFilter) {
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  searchInput.addEventListener('input', filterContent);
+  filterSelect.addEventListener('change', filterContent);
+</script>

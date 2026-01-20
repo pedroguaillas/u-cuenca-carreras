@@ -1,0 +1,506 @@
+[
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Administración de Empresas",
+    "descripcion": "¿Te apasionan los negocios, las finanzas y quieres aprender a administrar eficientemente organizaciones?",
+    "titulo": "Licenciado/a en Administración de Empresas",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Económicas y Administrativas"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Administración de Empresas (modalidad dual)",
+    "descripcion": "¿Quieres aprender a dirigir organizaciones, gestionar negocios y manejar finanzas, mientras pones en práctica tus conocimientos en empresas formadoras?",
+    "titulo": "Licenciado/a en Administración de Empresas",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Dual",
+    "facultad": "Ciencias Económicas y Administrativas"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Comunicación",
+    "descripcion": "¿Eres una persona creativa, que le gusta comunicarse con otras personas y te interesa aprender a crear estrategias de comunicación para empresas, medios, plataformas virtuales, entre otros?",
+    "titulo": "Licenciado/a en comunicación",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Filosofía Letras y Ciencias de la Educación"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Contabilidad y Auditoría",
+    "descripcion": "¿Te gustaría aprender a manejar los registros contables, las finanzas, la tributación, el control y auditoría en una empresa?",
+    "titulo": "Licenciado/a en Contabilidad y Auditoría",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Económicas y Administrativas"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Derecho",
+    "descripcion": "¿Te interesa ayudar a resolver conflictos, defender los derechos de las personas y conocer las leyes y normas que rigen la sociedad?",
+    "titulo": "Abogado/a",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Jurisprudencia y Ciencias Políticas y Sociales"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Economía",
+    "descripcion": "¿Deseas comprender el mundo de las decisiones humanas, la optimización de recursos y proponer soluciones que beneficien a la sociedad?",
+    "titulo": "Economista",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Económicas y Administrativas"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Emprendimiento e Innovación",
+    "descripcion": "¿Te apasiona liderar tus propios proyectos y emprendimientos, mientras adquieres habilidades para innovar y gestionar iniciativas únicas?",
+    "titulo": "Licenciado/a en Emprendimiento e Innovación",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Económicas y Administrativas"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Gastronomía",
+    "descripcion": "¿Quieres hacer de la cultura alimentaria tu profesión y aprender cómo crear productos gastronómicos nutritivos y de calidad?",
+    "titulo": "Licenciado/a en Gastronomía",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias de la Hospitalidad"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Género y Desarrollo",
+    "descripcion": "¿Crees en la justicia y los derechos para todas las personas y quieres aprender cómo los roles de género afectan a la sociedad?",
+    "titulo": "Licenciado/a en Género y Desarrollo",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Jurisprudencia y Ciencias Políticas y Sociales"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Hospitalidad y Hotelería",
+    "descripcion": "¿Eres una persona sociable y apasionada por la atención al cliente y te gustaría administrar empresas de alojamiento?",
+    "titulo": "Licenciado/a en Hospitalidad y Hotelería",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias de la Hospitalidad"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Mercadotecnia",
+    "descripcion": "¿Eres una persona creativa y quieres aprender técnicas de investigación de mercado, publicidad y estrategias de marketing?",
+    "titulo": "Licenciado/a en Mercadotecnia",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Económicas y Administrativas"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Orientación Familiar",
+    "descripcion": "¿Te gusta escuchar, ayudar a las personas y quieres aprender herramientas que mejoren las relaciones familiares?",
+    "titulo": "Licenciado/a en Orientación Familiar",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Jurisprudencia y Ciencias Políticas y Sociales"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Psicología Educativa",
+    "descripcion": "¿Te apasiona la educación, el desarrollo humano y deseas guiar aprendizajes y potenciar habilidades socioemocionales?",
+    "titulo": "Licenciado/a en Psicología Educativa",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Psicología"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Periodismo",
+    "descripcion": "¿Te interesa investigar, escribir y analizar la realidad con rigor y ética? ¿Te gustaría desarrollar habilidades en producción audiovisual?",
+    "titulo": "Licenciado/a en Periodismo",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Filosofía, Letras y Ciencias de la Educación"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Turismo",
+    "descripcion": "¿Te encanta conocer culturas y quieres aprender sobre la planificación, gestión y promoción de viajes y eventos?",
+    "titulo": "Licenciado/a en Turismo",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias de la Hospitalidad"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Sociología",
+    "descripcion": "¿Te interesa entender los problemas de la realidad social y buscar soluciones para mejorar la vida de la gente?",
+    "titulo": "Licenciado/a en Sociología",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Económicas y Administrativas"
+  },
+  {
+    "area": "Ciencias Sociales, Periodismo, Información y Derecho; Administración y Servicios",
+    "nombre": "Trabajo Social",
+    "descripcion": "¿Quieres ayudar a las personas más vulnerables, contribuir al cambio social y mejorar el bienestar social?",
+    "titulo": "Licenciado/a en Trabajo Social",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Jurisprudencia y Ciencias Políticas y Sociales"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Artes Escénicas",
+    "descripcion": "¿Te encanta el teatro, la danza y la actuación? ¿Quieres aprender técnicas de interpretación y dirección?",
+    "titulo": "Licenciado/a en Artes Escénicas",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Artes"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Artes Musicales",
+    "descripcion": "¿Amas la música y quieres desarrollar tus habilidades en composición e interpretación para ser parte de la industria?",
+    "titulo": "Licenciado/a en Artes Musicales",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Artes"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Artes Visuales",
+    "descripcion": "¿Te gusta crear a través del arte? Desarrolla tus habilidades en dibujo, pintura, escultura y fotografía.",
+    "titulo": "Licenciado/a en Artes Visuales",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Artes"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Cine",
+    "descripcion": "¿Te apasiona contar historias a través de imágenes en movimiento y quieres aprender a escribir y producir películas?",
+    "titulo": "Licenciado/a en Cine",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Filosofía, Letras y Ciencias de la Educación"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Diseño Gráfico",
+    "descripcion": "¿Te gusta plasmar ideas a través de lo visual para comunicar mensajes de manera efectiva e innovadora?",
+    "titulo": "Licenciado/a en Diseño Gráfico",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Artes"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Diseño de Interiores",
+    "descripcion": "¿Te apasiona la decoración y quieres aprender a diseñar espacios funcionales y estéticamente atractivos?",
+    "titulo": "Licenciado/a en Diseño de interiores",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Artes"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Educación Básica",
+    "descripcion": "¿Te apasiona formar nuevas generaciones y ayudar a niños y niñas a convertirse en agentes de cambio?",
+    "titulo": "Licenciado/a en Ciencias de la Educación Básica",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Filosofía, Letras y Ciencias de la Educación"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Educación Inicial",
+    "descripcion": "¿Te gustaría ser parte de la formación de niñas y niños pequeños y diseñar estrategias pedagógicas creativas?",
+    "titulo": "Licenciado/a en Ciencias de la Educación Inicial",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Filosofía, Letras y Ciencias de la Educación"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Pedagogía de la Actividad Física y Deporte",
+    "descripcion": "¿Te apasiona el deporte y quieres guiar a otros en el desarrollo de un estilo de vida saludable?",
+    "titulo": "Licenciado/a en Pedagogía de la Actividad Física y Deporte",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Filosofía, Letras y Ciencias de la Educación"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Pedagogía de las Artes y Humanidades",
+    "descripcion": "¿Te apasiona la filosofía y quieres fomentar el pensamiento crítico en la educación?",
+    "titulo": "Licenciado/a en Pedagogía de la Filosofía",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Filosofía, Letras y Ciencias de la Educación"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Pedagogía de las Ciencias Experimentales: Matemática y Física",
+    "descripcion": "¿Quieres impulsar el aprendizaje de las matemáticas y la física de manera creativa e innovadora?",
+    "titulo": "Licenciado/a en Pedagogía de las Matemáticas y la Física",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Filosofía, Letras y Ciencias de la Educación"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Pedagogía de las Ciencias Experimentales: Química y Biología",
+    "descripcion": "¿Quieres contribuir a la educación combinando conocimientos científicos con estrategias innovadoras?",
+    "titulo": "Licenciado/a en Pedagogía de la Química y la Biología",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Híbrida",
+    "facultad": "Filosofía, Letras y Ciencias de la Educación y Ciencias Químicas"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Pedagogía de la Historia y las Ciencias Sociales",
+    "descripcion": "¿Te apasiona la historia y quieres guiar a otros en la comprensión del pasado para reflexionar sobre el futuro?",
+    "titulo": "Licenciado/a en Pedagogía de la Historia y las Ciencias Sociales",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Filosofía, Letras y Ciencias de la Educación"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Pedagogía de los Idiomas Nacionales y Extranjeros",
+    "descripcion": "¿Tienes facilidad para aprender idiomas y te gustaría acompañar a otros en su aprendizaje del inglés?",
+    "titulo": "Licenciado/a en Pedagogía del idioma inglés",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Filosofía, Letras y Ciencias de la Educación"
+  },
+  {
+    "area": "Educación, Artes y Humanidades",
+    "nombre": "Pedagogía de la Lengua y Literatura",
+    "descripcion": "¿Amas la literatura y la escritura? Guía a jóvenes en el desarrollo de sus habilidades lingüísticas.",
+    "titulo": "Licenciado/a en Pedagogía de la Lengua y Literatura",
+    "duracion": "4 años (8 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Filosofía, Letras y Ciencias de la Educación"
+  },
+  {
+    "area": "Ingenierías, Tecnologías, Arquitectura, Ciencias Naturales Exactas y Agropecuarias",
+    "nombre": "Administración de Infraestructura y Plataformas Tecnológicas",
+    "descripcion": "¿Te gusta la programación y quieres brindar soluciones informáticas al sector productivo en corto tiempo?",
+    "titulo": "Tecnólogo/a Superior en Administración de Infraestructura y Plataformas Tecnológicas",
+    "duracion": "2 años (4 ciclos)",
+    "modalidad": "Híbrida",
+    "facultad": "Unidad Académica de formación técnica y tecnológica Salvador Allende"
+  },
+  {
+    "area": "Ingenierías, Tecnologías, Arquitectura, Ciencias Naturales Exactas y Agropecuarias",
+    "nombre": "Agronomía",
+    "descripcion": "¿Te interesa mejorar la producción de alimentos y la sustentabilidad en el campo?",
+    "titulo": "Ingeniero/a agrónomo/a",
+    "duracion": "5 años (10 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Agropecuarias"
+  },
+  {
+    "area": "Ingenierías, Tecnologías, Arquitectura, Ciencias Naturales Exactas y Agropecuarias",
+    "nombre": "Arquitectura",
+    "descripcion": "¿Eres creativo y te gustaría diseñar edificios, espacios públicos o planificar ciudades?",
+    "titulo": "Arquitecto/a",
+    "duracion": "5 años (10 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Arquitectura y Urbanismo"
+  },
+  {
+    "area": "Ingenierías, Tecnologías, Arquitectura, Ciencias Naturales Exactas y Agropecuarias",
+    "nombre": "Automatización e Instrumentación (Carrera Técnica)",
+    "descripcion": "¿Te gustaría aprender sobre el diseño y montaje de circuitos electrónicos y eléctricos en corto tiempo?",
+    "titulo": "Técnico/a Superior en Automatización e Instrumentación",
+    "duracion": "1.5 años (3 ciclos)",
+    "modalidad": "Híbrida",
+    "facultad": "Unidad Académica de formación técnica y tecnológica Salvador Allende"
+  },
+  {
+    "area": "Ingenierías, Tecnologías, Arquitectura, Ciencias Naturales Exactas y Agropecuarias",
+    "nombre": "Computación",
+    "descripcion": "¿Quieres aprender a programar software y crear soluciones innovadoras para los desafíos tecnológicos?",
+    "titulo": "Ingeniero/a en Ciencias de la Computación",
+    "duracion": "5 años (10 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ingeniería"
+  },
+  {
+    "area": "Ingenierías, Tecnologías, Arquitectura, Ciencias Naturales Exactas y Agropecuarias",
+    "nombre": "Electricidad",
+    "descripcion": "¿Te interesa la energía y el futuro sostenible? Diseña y desarrolla sistemas eléctricos innovadores.",
+    "titulo": "Ingeniero/a Eléctrico/a",
+    "duracion": "5 años (10 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ingeniería"
+  },
+  {
+    "area": "Ingenierías, Tecnologías, Arquitectura, Ciencias Naturales Exactas y Agropecuarias",
+    "nombre": "Ingeniería Ambiental",
+    "descripcion": "¿Te apasiona el medio ambiente? Diseña soluciones innovadoras y sostenibles para los desafíos ambientales.",
+    "titulo": "Ingeniero/a Ambiental",
+    "duracion": "5 años (10 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Químicas"
+  },
+  {
+    "area": "Ingenierías, Tecnologías, Arquitectura, Ciencias Naturales Exactas y Agropecuarias",
+    "nombre": "Ingeniería Civil",
+    "descripcion": "¿Te interesa el diseño y la construcción de edificios, puentes y carreteras utilizando matemáticas y física?",
+    "titulo": "Ingeniero/a Civil",
+    "duracion": "5 años (10 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ingeniería"
+  },
+  {
+    "area": "Ingenierías, Tecnologías, Arquitectura, Ciencias Naturales Exactas y Agropecuarias",
+    "nombre": "Ingeniería Industrial",
+    "descripcion": "¿Te gustaría mejorar la eficiencia de las empresas perfeccionando procesos de producción, logística y calidad?",
+    "titulo": "Ingeniero/a Industrial",
+    "duracion": "5 años (10 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Químicas"
+  },
+  {
+    "area": "Ingenierías, Tecnologías, Arquitectura, Ciencias Naturales Exactas y Agropecuarias",
+    "nombre": "Ingeniería Química",
+    "descripcion": "¿Quieres desarrollar procesos sostenibles e innovadores en industrias como la alimentaria o petroquímica?",
+    "titulo": "Ingeniero/a Químico/a",
+    "duracion": "5 años (10 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Químicas"
+  },
+  {
+    "area": "Ingenierías, Tecnologías, Arquitectura, Ciencias Naturales Exactas y Agropecuarias",
+    "nombre": "Instalaciones de Redes Eléctricas (Carrera Técnica)",
+    "descripcion": "¿Quieres aprender sobre instalación y mantenimiento de redes eléctricas en corto tiempo?",
+    "titulo": "Técnico/a Superior en Instalaciones de Redes Eléctricas",
+    "duracion": "1.5 años (3 ciclos)",
+    "modalidad": "Híbrida",
+    "facultad": "Unidad Académica de formación técnica y tecnológica Salvador Allende"
+  },
+  {
+    "area": "Ingenierías, Tecnologías, Arquitectura, Ciencias Naturales Exactas y Agropecuarias",
+    "nombre": "Medicina Veterinaria",
+    "descripcion": "¿Amas a los animales y quieres trabajar por su bienestar y salud?",
+    "titulo": "Médico/a Veterinario",
+    "duracion": "5 años (10 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Agropecuarias"
+  },
+  {
+    "area": "Ingenierías, Tecnologías, Arquitectura, Ciencias Naturales Exactas y Agropecuarias",
+    "nombre": "Telecomunicaciones",
+    "descripcion": "¿Te apasiona la tecnología de redes de comunicación, sistemas móviles y procesamiento de señales?",
+    "titulo": "Ingeniero/a en Telecomunicaciones",
+    "duracion": "5 años (10 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ingeniería"
+  },
+  {
+    "area": "Salud Humana y Bienestar",
+    "nombre": "Bioquímica y Farmacia",
+    "descripcion": "¿Te interesa la innovación en medicamentos, la seguridad alimentaria y el diagnóstico médico?",
+    "titulo": "Bioquímico/a Farmacéutico/a",
+    "duracion": "5 años (10 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Químicas"
+  },
+  {
+    "area": "Salud Humana y Bienestar",
+    "nombre": "Enfermería",
+    "descripcion": "¿Tienes vocación de servicio y quieres cuidar pacientes como profesional de la salud?",
+    "titulo": "Licenciado/a en Enfermería",
+    "duracion": "4.5 años (7 ciclos + 2 internado rotativo)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Médicas"
+  },
+  {
+    "area": "Salud Humana y Bienestar",
+    "nombre": "Estimulación Temprana en Salud",
+    "descripcion": "¿Te interesa el desarrollo infantil y quieres aprender técnicas para tratar trastornos del desarrollo?",
+    "titulo": "Licenciado/a en Estimulación Temprana en Salud",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Médicas"
+  },
+  {
+    "area": "Salud Humana y Bienestar",
+    "nombre": "Fisioterapia",
+    "descripcion": "¿Te gustaría aprender a rehabilitar lesiones para mejorar la calidad de vida de los pacientes?",
+    "titulo": "Licenciado/a en Fisioterapia",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Médicas"
+  },
+  {
+    "area": "Salud Humana y Bienestar",
+    "nombre": "Fonoaudiología",
+    "descripcion": "¿Te interesa tratar trastornos del habla, lenguaje y audición para mejorar la comunicación de las personas?",
+    "titulo": "Licenciado/a en Fonoaudiología",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Médicas"
+  },
+  {
+    "area": "Salud Humana y Bienestar",
+    "nombre": "Imagenología y Radiología",
+    "descripcion": "¿Quieres ayudar con el diagnóstico utilizando técnicas como radiografías, tomografías y resonancias?",
+    "titulo": "Licenciado/a en Imagenología y Radiología",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Médicas"
+  },
+  {
+    "area": "Salud Humana y Bienestar",
+    "nombre": "Laboratorio Clínico",
+    "descripcion": "¿Te encanta la ciencia y quieres ayudar a diagnosticar enfermedades mediante el análisis de muestras biológicas?",
+    "titulo": "Licenciado/a en Laboratorio Clínico",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Médicas"
+  },
+  {
+    "area": "Salud Humana y Bienestar",
+    "nombre": "Medicina",
+    "descripcion": "¿Te apasiona curar a los demás y aprender sobre anatomía, diagnóstico y tratamiento?",
+    "titulo": "Médico/a",
+    "duracion": "6 años (10 ciclos + 2 internado rotativo)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Médicas"
+  },
+  {
+    "area": "Salud Humana y Bienestar",
+    "nombre": "Nutrición y Dietética",
+    "descripcion": "¿Te gustaría promover hábitos alimenticios saludables para prevenir enfermedades y mejorar la calidad de vida?",
+    "titulo": "Licenciado/a en Nutrición y Dietética",
+    "duracion": "4.5 (7 ciclos + 2 internado rotativo)",
+    "modalidad": "Presencial",
+    "facultad": "Ciencias Médicas"
+  },
+  {
+    "area": "Salud Humana y Bienestar",
+    "nombre": "Odontología",
+    "descripcion": "¿Te interesa trabajar en la salud bucal y el tratamiento de enfermedades dentales?",
+    "titulo": "Odontólogo/a",
+    "duracion": "5 años (10 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Odontología"
+  },
+  {
+    "area": "Salud Humana y Bienestar",
+    "nombre": "Psicología",
+    "descripcion": "¿Te interesa estudiar el comportamiento humano y estrategias de intervención para la salud mental?",
+    "titulo": "Licenciado/a en Psicología",
+    "duracion": "4.5 años (9 ciclos)",
+    "modalidad": "Presencial",
+    "facultad": "Psicología"
+  }
+]
